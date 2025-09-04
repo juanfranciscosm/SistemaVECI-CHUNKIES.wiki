@@ -23,9 +23,9 @@ Este sistema permite gestionar:
 
 ## Diagramas ERD
 
-![Diagrama ERD VENTAS-INGRESOS](docs/img/ERD-VENTAS-INGRESOS.png)
+![Diagrama ERD VENTAS-INGRESOS](https://github.com/juanfranciscosm/SistemaVECI-CHUNKIES/blob/main/docs/img/ERD-VENTAS-INGRESOS.png)
 
-![Diagrama ERD COMPRAS-EGRESOS](docs/img/ERD-COMPRAS-EGRESOS.png)
+![Diagrama ERD COMPRAS-EGRESOS](https://github.com/juanfranciscosm/SistemaVECI-CHUNKIES/blob/main/docs/img/ERD-COMPRAS-EGRESOS.png)
 
 ## ⚙️ Requisitos
 
